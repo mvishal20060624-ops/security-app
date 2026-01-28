@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Active Secure Call</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-dark": "#0a0a0c",
+                        "danger": "#ff3b30"
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .ios-blur {
+            backdrop-filter: blur(40px) brightness(0.3);
+            -webkit-backdrop-filter: blur(40px) brightness(0.3);
+        }
+        .avatar-bg {
+            background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfEe_t7KQpiVmja3pA0enzxtvxsiu1ItQo9b8DHbBbPEUBVxoERZPafObZZc66emAJqPmYlYe6E05UQVkfhlaYiM_4Y8eo6fLcqvk7OadP7kzCDvfV5mgp9JgaXbWIDNH1q6N1zYn9PQPE2IZPYf088VfvPJTATkRGLLrcEl9scQwFJRHtzdXI5EFU9oe29tmwLFUn130AjyZ3UtyLJ9C4tCSEGaI6zc1pn7htnE5CZUu2bGEV-Ya-6amtOIq0zXnAFDBjQAmGYHc");
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-white overflow-hidden">
+<div class="relative h-screen w-full max-w-md mx-auto overflow-hidden bg-background-dark">
+<div class="absolute inset-0 avatar-bg scale-110"></div>
+<div class="absolute inset-0 ios-blur"></div>
+<div class="relative z-10 pt-16 flex flex-col items-center gap-1">
+<div class="flex items-center gap-1.5 bg-black/20 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/10">
+<span class="material-symbols-outlined text-[16px] text-primary">shield</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-white/80">End-to-End Encrypted</span>
+</div>
+</div>
+<div class="relative z-10 mt-16 flex flex-col items-center">
+<div class="size-32 rounded-full border-2 border-white/10 shadow-2xl mb-6 bg-center bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfEe_t7KQpiVmja3pA0enzxtvxsiu1ItQo9b8DHbBbPEUBVxoERZPafObZZc66emAJqPmYlYe6E05UQVkfhlaYiM_4Y8eo6fLcqvk7OadP7kzCDvfV5mgp9JgaXbWIDNH1q6N1zYn9PQPE2IZPYf088VfvPJTATkRGLLrcEl9scQwFJRHtzdXI5EFU9oe29tmwLFUn130AjyZ3UtyLJ9C4tCSEGaI6zc1pn7htnE5CZUu2bGEV-Ya-6amtOIq0zXnAFDBjQAmGYHc");'></div>
+<h1 class="text-3xl font-semibold tracking-tight">Ghost 7</h1>
+<p class="text-primary font-medium mt-2 flex items-center gap-2">
+<span class="inline-block size-2 bg-primary rounded-full animate-pulse"></span>
+                04:52
+            </p>
+</div>
+<div class="absolute bottom-0 left-0 right-0 z-20 px-8 pb-16">
+<div class="grid grid-cols-3 gap-y-10 mb-16">
+<div class="flex flex-col items-center gap-2">
+<button class="size-16 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors border border-white/5">
+<span class="material-symbols-outlined text-2xl">mic_off</span>
+</button>
+<span class="text-xs font-medium text-white/60">Mute</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<button class="size-16 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors border border-white/5">
+<span class="material-symbols-outlined text-2xl">volume_up</span>
+</button>
+<span class="text-xs font-medium text-white/60">Speaker</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<button class="size-16 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors border border-white/5">
+<span class="material-symbols-outlined text-2xl">videocam</span>
+</button>
+<span class="text-xs font-medium text-white/60">Video</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<button class="size-16 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors border border-white/5">
+<span class="material-symbols-outlined text-2xl">dialpad</span>
+</button>
+<span class="text-xs font-medium text-white/60">Keypad</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<button class="size-16 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors border border-white/5">
+<span class="material-symbols-outlined text-2xl">person_add</span>
+</button>
+<span class="text-xs font-medium text-white/60">Add</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<button class="size-16 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-colors border border-white/5">
+<span class="material-symbols-outlined text-2xl">contacts</span>
+</button>
+<span class="text-xs font-medium text-white/60">Contacts</span>
+</div>
+</div>
+<div class="flex justify-center mb-8">
+<button class="size-20 rounded-full bg-danger flex items-center justify-center shadow-lg shadow-danger/30 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-4xl leading-none">call_end</span>
+</button>
+</div>
+<div class="flex justify-center">
+<div class="w-32 h-1 bg-white/20 rounded-full"></div>
+</div>
+</div>
+<div class="absolute bottom-10 left-6 z-30 flex flex-col items-center gap-1">
+<button class="size-12 rounded-full bg-red-500/20 border border-red-500/50 flex items-center justify-center text-red-500 backdrop-blur-md active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-xl">power_settings_new</span>
+</button>
+<span class="text-[9px] font-bold text-red-500 uppercase tracking-widest">Panic</span>
+</div>
+</div>
+<div class="fixed inset-0 bg-black z-[100] flex flex-col items-center justify-center pointer-events-none opacity-0">
+<div class="text-center space-y-4">
+<span class="material-symbols-outlined text-6xl text-white/10">shield</span>
+<p class="text-white/20 font-medium tracking-widest uppercase text-xs">Session Terminated</p>
+</div>
+</div>
+
+</body></html>

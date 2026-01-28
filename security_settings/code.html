@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Security Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Custom Toggle Switch Style */
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 44px;
+            height: 24px;
+        }
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #3f4451;
+            transition: .4s;
+            border-radius: 24px;
+        }
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+        input:checked + .slider {
+            background-color: #135bec;
+        }
+        input:checked + .slider:before {
+            transform: translateX(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-white min-h-screen">
+<div class="max-w-md mx-auto min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light dark:bg-background-dark p-4 border-b border-gray-200 dark:border-gray-800">
+<div class="text-primary flex size-10 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h1 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Security Settings</h1>
+</header>
+<main class="flex-1 overflow-y-auto pb-10">
+<!-- Section: PIN Management -->
+<section class="mt-4">
+<h3 class="text-gray-500 dark:text-[#9da6b9] text-xs font-bold uppercase tracking-widest px-4 pb-2 pt-4">PIN Management</h3>
+<!-- List Item: Change Master PIN -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#161c2a] px-4 min-h-[72px] py-2 justify-between border-b border-gray-100 dark:border-gray-800/50 cursor-pointer hover:bg-gray-50 dark:hover:bg-primary/5 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-11">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal">Change Master PIN</p>
+<p class="text-gray-500 dark:text-[#9da6b9] text-sm font-normal">Update your primary access code</p>
+</div>
+</div>
+<div class="shrink-0 text-gray-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+<!-- List Item: Set Decoy PIN -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#161c2a] px-4 min-h-[72px] py-2 justify-between cursor-pointer hover:bg-gray-50 dark:hover:bg-primary/5 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-11">
+<span class="material-symbols-outlined">shield_with_heart</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal">Set Decoy PIN</p>
+<p class="text-gray-500 dark:text-[#9da6b9] text-sm font-normal">Opens a fake profile for privacy</p>
+</div>
+</div>
+<div class="shrink-0 text-gray-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Section: Stealth Features -->
+<section class="mt-6">
+<h3 class="text-gray-500 dark:text-[#9da6b9] text-xs font-bold uppercase tracking-widest px-4 pb-2 pt-4">Stealth Features</h3>
+<!-- List Item: Camouflage App Icon -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#161c2a] px-4 min-h-[72px] py-2 justify-between border-b border-gray-100 dark:border-gray-800/50 cursor-pointer hover:bg-gray-50 dark:hover:bg-primary/5 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-11">
+<span class="material-symbols-outlined">app_badging</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal">Camouflage App Icon</p>
+<p class="text-gray-500 dark:text-[#9da6b9] text-sm font-normal">Disguise as Calculator or Weather</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-medium text-primary px-2 py-1 bg-primary/10 rounded">Weather</span>
+<div class="shrink-0 text-gray-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- List Item: Hide Notifications -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#161c2a] px-4 min-h-[72px] py-2 justify-between cursor-pointer hover:bg-gray-50 dark:hover:bg-primary/5 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-11">
+<span class="material-symbols-outlined">notifications_off</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal">Stealth Notifications</p>
+<p class="text-gray-500 dark:text-[#9da6b9] text-sm font-normal">Show generic content on lock screen</p>
+</div>
+</div>
+<label class="switch">
+<input checked="" type="checkbox"/>
+<span class="slider"></span>
+</label>
+</div>
+</section>
+<!-- Section: Automation -->
+<section class="mt-6">
+<h3 class="text-gray-500 dark:text-[#9da6b9] text-xs font-bold uppercase tracking-widest px-4 pb-2 pt-4">Automation</h3>
+<!-- List Item: Auto-Lock on Shake -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#161c2a] px-4 min-h-[72px] py-2 justify-between border-b border-gray-100 dark:border-gray-800/50 cursor-pointer hover:bg-gray-50 dark:hover:bg-primary/5 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-11">
+<span class="material-symbols-outlined">vibration</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal">Auto-Lock on Shake</p>
+<p class="text-gray-500 dark:text-[#9da6b9] text-sm font-normal">Shake phone to immediately lock vault</p>
+</div>
+</div>
+<label class="switch">
+<input type="checkbox"/>
+<span class="slider"></span>
+</label>
+</div>
+<!-- List Item: FaceID / TouchID -->
+<div class="flex items-center gap-4 bg-white dark:bg-[#161c2a] px-4 min-h-[72px] py-2 justify-between cursor-pointer hover:bg-gray-50 dark:hover:bg-primary/5 transition-colors">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-11">
+<span class="material-symbols-outlined">face</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-medium leading-normal">Biometric Unlock</p>
+<p class="text-gray-500 dark:text-[#9da6b9] text-sm font-normal">Use FaceID or TouchID for access</p>
+</div>
+</div>
+<label class="switch">
+<input checked="" type="checkbox"/>
+<span class="slider"></span>
+</label>
+</div>
+</section>
+<!-- Warning Info -->
+<div class="p-6 text-center">
+<p class="text-xs text-gray-500 dark:text-gray-500 leading-relaxed">
+                    A Decoy PIN will open a separate, isolated profile. Use this if you are forced to unlock the app under duress. Ensure your decoy profile has non-sensitive content.
+                </p>
+</div>
+<!-- Destructive Action -->
+<div class="px-4 mt-2">
+<button class="w-full py-4 text-red-500 font-semibold text-base bg-white dark:bg-[#161c2a] rounded-xl border border-gray-100 dark:border-gray-800/50 active:scale-[0.98] transition-transform">
+                    Self-Destruct All Data
+                </button>
+<p class="text-[10px] text-center mt-2 text-gray-400 dark:text-gray-600 uppercase tracking-tighter">Requires 3 separate confirmations</p>
+</div>
+</main>
+<!-- Navigation Placeholder (iOS Style) -->
+<footer class="h-16 flex items-center justify-around bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-gray-800">
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-medium">Chats</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-gray-400">
+<span class="material-symbols-outlined">contacts</span>
+<span class="text-[10px] font-medium">Contacts</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</div>
+</footer>
+</div>
+</body></html>

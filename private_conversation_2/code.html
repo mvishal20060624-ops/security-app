@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Encrypted Chat with Voice Messages</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .message-gradient-sent {
+            background: linear-gradient(135deg, #135bec 0%, #0a46c1 100%);
+        }
+        .message-gradient-received {
+            background: linear-gradient(135deg, #282e39 0%, #1c212b 100%);
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white selection:bg-primary/30">
+<div class="flex flex-col h-screen max-w-md mx-auto relative overflow-hidden bg-background-light dark:bg-background-dark border-x border-white/5">
+<div class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 ios-blur border-b border-white/10 px-4 pt-12 pb-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<button class="text-white/70">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<div class="relative">
+<div class="size-10 rounded-full bg-center bg-cover border border-white/10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfEe_t7KQpiVmja3pA0enzxtvxsiu1ItQo9b8DHbBbPEUBVxoERZPafObZZc66emAJqPmYlYe6E05UQVkfhlaYiM_4Y8eo6fLcqvk7OadP7kzCDvfV5mgp9JgaXbWIDNH1q6N1zYn9PQPE2IZPYf088VfvPJTATkRGLLrcEl9scQwFJRHtzdXI5EFU9oe29tmwLFUn130AjyZ3UtyLJ9C4tCSEGaI6zc1pn7htnE5CZUu2bGEV-Ya-6amtOIq0zXnAFDBjQAmGYHc");'></div>
+<div class="absolute bottom-0 right-0 size-3 bg-green-500 rounded-full border-2 border-background-dark"></div>
+</div>
+<div>
+<h2 class="text-sm font-bold leading-tight tracking-tight">Ghost 7</h2>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[10px] text-primary">lock</span>
+<p class="text-[10px] text-white/50 font-medium uppercase tracking-wider">End-to-End Encrypted</p>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex items-center gap-1 mr-1">
+<button class="relative size-8 flex items-center justify-center rounded-full text-white/70 hover:bg-white/5 active:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<div class="absolute -top-0.5 -right-0.5 bg-background-dark/80 rounded-full p-0.5">
+<span class="material-symbols-outlined text-[10px] text-primary block" style="font-variation-settings: 'FILL' 1">lock</span>
+</div>
+</button>
+<button class="relative size-8 flex items-center justify-center rounded-full text-white/70 hover:bg-white/5 active:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">videocam</span>
+<div class="absolute -top-0.5 -right-0.5 bg-background-dark/80 rounded-full p-0.5">
+<span class="material-symbols-outlined text-[10px] text-primary block" style="font-variation-settings: 'FILL' 1">lock</span>
+</div>
+</button>
+</div>
+<div class="flex items-center bg-primary/10 border border-primary/20 rounded-full px-3 py-1.5 gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">flare</span>
+<p class="text-primary text-xs font-bold leading-none">04:52</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto p-4 space-y-6 flex flex-col">
+<div class="bg-white/5 border border-white/5 rounded-xl p-4 mb-2">
+<div class="flex gap-3">
+<div class="shrink-0 pt-0.5">
+<span class="material-symbols-outlined text-[16px] text-white/30">lock</span>
+</div>
+<p class="text-[11px] leading-relaxed text-white/40 text-center mx-auto max-w-[280px]">
+                        Messages, calls, and video calls are end-to-end encrypted. No one outside of this chat, not even the app, can read, listen to, or share them.
+                    </p>
+</div>
+</div>
+<div class="flex justify-center">
+<span class="text-[10px] font-bold text-white/30 uppercase tracking-[0.2em]">Today</span>
+</div>
+<div class="flex items-end gap-2 group">
+<div class="size-8 rounded-full bg-center bg-cover shrink-0 border border-white/5" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuADucjdm0HCTPLzMG-gMlVkGTMhq0aXdgNoUoO7PhSV0Uiv7a6NgqTbxl1znOnzw9SJt9Vcbv5UQ1avbXUp6fgQ0Wpl8-MVMakPm5mlU9kZMwbhTT_RbQkxTpqOxAuSCUcdq_7Hjfc_EFCsCntM_gbRueCGEu9yT7RHikI5E5qgm7mdrQqYgWKCOxvjzFZ0EXXthUpqnOwWgD2EVEE7OZXAO8V7QeqyL-eEJtNngmhr0-tM0gmIpiLACKPUyBoJra4uEVMyCr5Sjg0");'></div>
+<div class="flex flex-col gap-1 max-w-[75%]">
+<div class="message-gradient-received p-3 rounded-2xl rounded-bl-none shadow-sm border border-white/5">
+<p class="text-sm leading-relaxed text-white/90">The server logs for Project X have been wiped. Are we clear for the next phase?</p>
+</div>
+<span class="text-[10px] text-white/30 ml-1">11:02 AM • Expiring soon</span>
+</div>
+</div>
+<div class="flex items-end gap-2 justify-end">
+<div class="flex flex-col gap-1 items-end max-w-[75%]">
+<div class="message-gradient-sent p-3 rounded-2xl rounded-br-none shadow-lg shadow-primary/10">
+<p class="text-sm leading-relaxed text-white">Confirmed. All traces are gone. Uploading the secondary manifest now.</p>
+</div>
+<div class="flex items-center gap-1 mr-1">
+<span class="text-[10px] text-white/30">11:05 AM</span>
+<span class="material-symbols-outlined text-[12px] text-primary">done_all</span>
+</div>
+</div>
+<div class="size-8 rounded-full bg-center bg-cover shrink-0 border border-white/5" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBNB20gMpOwfjl9mTX_Hv0q2muo7i1gicB-uwJkmYZPWzEJSI917bLHu6q0_bH1xzam0DRtVS6LVlUGk54La0SJqEFQ4PDz61M-TKpO9_w4IuSXOFnmI3g6IczfdWneV5GnrL06057OGq6ZvJe4J5r99BCpxKwf3Ju3Jx8eJptiT46A2S0Tw89fswxHumj3tAkCCBf64xYZZ1yTHvmp_fu78SQ2fAx5z4i4HPhLMeV83S-WAM2wDKqJl9R3uPXk-PI_bGKxuOUxmM");'></div>
+</div>
+<div class="flex items-end gap-2">
+<div class="size-8 rounded-full bg-center bg-cover shrink-0 border border-white/5" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBlSTY56-ZYuJ4HBJ8HYiI0W83i8J7kPjLPYGws9N_RuvMwokzZplbvnsCN4qoMBX4BBJtgRLiSs3W8oS4RqOwl4cjlaVyqZ7mJcwQL_OwNjKz1wLDjAgHWP1Fx57n8CcSRzh1DTBqGXb83dgAq7mJBiM9SRzC-EtMQfCh9f6MaTxxPP9O9gcKp-w9D6XwMvnveLzbe7FQYHhnrzhfD7apCRTMWwpODVJ_JBCZpQc7HCTAXxEy0mxp6ffqsyWstcoJdHOLPOldSz6A");'></div>
+<div class="flex flex-col gap-1 max-w-[75%]">
+<div class="message-gradient-received p-3 rounded-2xl rounded-bl-none shadow-sm border border-white/5">
+<div class="flex items-center gap-3 w-48">
+<button class="size-8 flex items-center justify-center rounded-full bg-white/10 text-white">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1">play_arrow</span>
+</button>
+<div class="flex-1 h-1 bg-white/10 rounded-full relative">
+<div class="absolute inset-y-0 left-0 w-1/3 bg-primary rounded-full"></div>
+</div>
+<span class="text-[10px] font-mono text-white/60">0:14</span>
+</div>
+</div>
+<span class="text-[10px] text-white/30 ml-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[10px]">lock</span>
+                        Encrypted Voice • 11:08 AM
+                    </span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-24 left-4 z-30">
+<button class="size-12 rounded-full bg-red-500/10 border border-red-500/50 flex items-center justify-center text-red-500 shadow-lg shadow-red-500/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">power_settings_new</span>
+</button>
+<p class="text-[9px] text-red-500/70 font-bold mt-1 text-center uppercase">Panic</p>
+</div>
+<div class="p-4 bg-background-light dark:bg-background-dark/95 ios-blur border-t border-white/5">
+<div class="flex items-center gap-3">
+<button class="size-10 flex items-center justify-center rounded-full bg-white/5 text-white/50 hover:text-white transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+<div class="flex-1 relative flex items-center">
+<input class="w-full bg-white/5 border-none focus:ring-1 focus:ring-primary/50 rounded-2xl py-3 px-4 pr-20 text-sm text-white placeholder:text-white/20" placeholder="Secure message..." type="text"/>
+<div class="absolute right-3 flex items-center gap-2">
+<button class="text-white/30 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">attach_file</span>
+</button>
+<button class="text-white/30 hover:text-primary transition-colors flex items-center relative">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+<div class="absolute -top-1 -right-1">
+<span class="material-symbols-outlined text-[8px] text-primary" style="font-variation-settings: 'FILL' 1">lock</span>
+</div>
+</button>
+</div>
+</div>
+<button class="size-10 flex items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/30 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<div class="h-6 w-full flex justify-center items-end pb-1">
+<div class="w-32 h-1 bg-white/10 rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 bg-black z-[100] flex flex-col items-center justify-center pointer-events-none opacity-0">
+<div class="text-center space-y-4">
+<span class="material-symbols-outlined text-6xl text-white/10">shield</span>
+<p class="text-white/20 font-medium tracking-widest uppercase text-xs">System Locked</p>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-preview-blur {
+            filter: blur(6px);
+            user-select: none;
+            opacity: 0.6;
+        }
+        .pin-dot {
+            @apply w-3.5 h-3.5 rounded-full border-2 border-primary/40 transition-all;
+        }
+        .pin-dot.filled {
+            @apply bg-primary border-primary;
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white min-h-screen overflow-hidden">
+<div class="relative flex h-full min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden max-w-[430px] mx-auto shadow-2xl">
+<div class="absolute inset-0 z-[100] bg-background-dark/95 ios-blur flex flex-col items-center justify-center p-8 transition-opacity duration-300 pointer-events-none opacity-0 group-active:opacity-100">
+<div class="mb-8 text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4 block">lock_person</span>
+<h3 class="text-xl font-bold text-white mb-2">Unlock Conversation</h3>
+<p class="text-[#9da6b9] text-sm">Enter the 6-digit PIN for this chat</p>
+</div>
+<div class="flex gap-4 mb-12">
+<div class="pin-dot filled"></div>
+<div class="pin-dot filled"></div>
+<div class="pin-dot"></div>
+<div class="pin-dot"></div>
+<div class="pin-dot"></div>
+<div class="pin-dot"></div>
+</div>
+<div class="grid grid-cols-3 gap-6 w-full max-w-[280px]">
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">1</button>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">2</button>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">3</button>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">4</button>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">5</button>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">6</button>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">7</button>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">8</button>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">9</button>
+<div class="aspect-square"></div>
+<button class="aspect-square flex items-center justify-center text-2xl font-semibold bg-white/5 rounded-full active:bg-white/20">0</button>
+<button class="aspect-square flex items-center justify-center text-white/60 active:text-white">
+<span class="material-symbols-outlined text-3xl">backspace</span>
+</button>
+</div>
+<button class="mt-12 text-primary font-semibold text-sm">Forgot PIN?</button>
+</div>
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 ios-blur px-4 pt-12 pb-4">
+<div class="flex items-center justify-between">
+<div class="flex size-10 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-white text-[28px]">settings</span>
+</div>
+<div class="flex flex-col items-center">
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Private Chats</h2>
+<div class="flex items-center gap-1">
+<div class="w-1.5 h-1.5 rounded-full bg-green-500"></div>
+<span class="text-[10px] text-[#9da6b9] uppercase tracking-widest font-bold">PIN Secured</span>
+</div>
+</div>
+<div class="flex w-10 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg h-10 bg-transparent text-primary gap-2 transition-colors">
+<span class="material-symbols-outlined text-[28px]">shield_with_heart</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-4 py-2">
+<div class="bg-primary/10 border border-primary/20 rounded-xl p-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">lock</span>
+<p class="text-xs font-medium text-primary/90">Individual PIN protection is active for all chats.</p>
+</div>
+<span class="material-symbols-outlined text-primary/60 text-sm cursor-pointer">close</span>
+</div>
+</div>
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-11 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-[#9da6b9] flex border-none bg-white/5 dark:bg-[#282e39] items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-white focus:outline-0 focus:ring-0 border-none bg-white/5 dark:bg-[#282e39] focus:border-none h-full placeholder:text-[#9da6b9] px-4 pl-2 text-base font-normal leading-normal" placeholder="Search locked chats" value=""/>
+</div>
+</label>
+</div>
+<div class="flex-1 overflow-y-auto px-2">
+<div class="flex items-center gap-4 px-4 min-h-[80px] py-3 justify-between hover:bg-white/5 rounded-2xl cursor-pointer transition-colors group relative">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-primary/30" data-alt="Profile picture of Alex Rivera" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBxZ1g7F4uRdQU_xnMT6EsWsd86lynR0q-zgWSQ845HBC5zCJ9xE9j-Safabz-MoT7lHfCNHkxDLoBkSpH9yzlTiZKrcY29lhx4RdkOT5pPjTmuXG_gw-NWmYEFez5WtPHZRrpHgmy1AVE7y4kD4cmjUh0H3jatNnPlWERqJR3RLw0JCDCbdWLrju8iyXc3LA1zJLwLVwF0O1cikXfs4YPo4JWXt1j1G-0roqLqQKvSCfqEShqVoUFV0UYc0Poh6SxG5LblZ8sFZ_s");'></div>
+<div class="absolute -top-1 -right-1 w-6 h-6 bg-background-dark border-2 border-primary/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[14px] font-bold">pin</span>
+</div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-1.5">
+<p class="text-white text-base font-semibold leading-tight line-clamp-1">Alex Rivera</p>
+<span class="material-symbols-outlined text-primary text-[16px] font-fill">lock</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[#9da6b9] text-[14px]">key</span>
+<p class="text-[#9da6b9] text-sm font-normal leading-normal line-clamp-1 text-preview-blur">Confirming the drop-off location for tonight.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0">
+<p class="text-[#9da6b9] text-[12px] font-medium">2m ago</p>
+<div class="bg-primary text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full min-w-[18px] text-center">2</div>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[80px] py-3 justify-between hover:bg-white/5 rounded-2xl cursor-pointer transition-colors group">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-primary/30" data-alt="Profile picture of Sarah Chen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBhp8FCeIK_5q9yTreBPsGn3AMZgbDJgAi5QcPtJSKs0Q17d5muL2KilRDGmu3OuKt6q0qobyNdZIXmEznAjjj8qLwelYrty7DjHuis_yDvAxZRnr9VIUjkGvtdOuWJ1E4duejueou5uLW1yGN7O38itccf-llCz5r3hI4eJML12OdcjaVgiV6lLYcbxUNyKt1Q-ZvEpajz2sSCUgxhF6EE-rxFerfDO0tG4IIfUYWP1SImgIHU6CR5I6hPkUhAq84vmJLipt1zGdE");'></div>
+<div class="absolute -top-1 -right-1 w-6 h-6 bg-background-dark border-2 border-primary/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[14px] font-bold">pin</span>
+</div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-1.5">
+<p class="text-white text-base font-semibold leading-tight line-clamp-1">Sarah Chen</p>
+<span class="material-symbols-outlined text-primary text-[16px] font-fill">lock</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[#9da6b9] text-[14px]">key</span>
+<p class="text-[#9da6b9] text-sm font-normal leading-normal line-clamp-1 text-preview-blur">The encrypted keys have been rotated successfully.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0">
+<p class="text-[#9da6b9] text-[12px] font-medium">1h ago</p>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[80px] py-3 justify-between hover:bg-white/5 rounded-2xl cursor-pointer transition-colors group">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="bg-primary/20 flex items-center justify-center aspect-square rounded-full h-14 w-14 border-2 border-primary/40 text-primary">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<div class="absolute -top-1 -right-1 w-6 h-6 bg-background-dark border-2 border-primary/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[14px] font-bold">pin</span>
+</div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-1.5">
+<p class="text-white text-base font-semibold leading-tight line-clamp-1">Project X Team</p>
+<span class="material-symbols-outlined text-primary text-[16px] font-fill">lock</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[#9da6b9] text-[14px]">key</span>
+<p class="text-[#9da6b9] text-sm font-normal leading-normal line-clamp-1 text-preview-blur">Marcus: Sending the latest blueprints now.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0">
+<p class="text-[#9da6b9] text-[12px] font-medium">Yesterday</p>
+</div>
+</div>
+<div class="flex items-center gap-4 px-4 min-h-[80px] py-3 justify-between hover:bg-white/5 rounded-2xl cursor-pointer transition-colors group">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-primary/30" data-alt="Profile picture of David Kim" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAIA8cP_wmgemurRH0ygs3OmOQkeYpzOnWkOcBIEG9Wle4Zg4XXXA0H5DX-HI00dETjKcoTTvzTSxfmSWbun5Oh6j_Y8Zn5blgCQon5QIVhJ675w2X4gX7Top9CI0hS_BdH0qQ45aiD_NiTFmtVf9TYI1ZiLqi7PwK9up05e3eAWaAe6P1C9XlGexuF3MrVE7c0DSGvsN_BVB010i6xIz82InfeyZiLgql0nsK4OHpajG_XA1c8NRBAwZUElx3-I5TxjlXm_YuGxpk");'></div>
+<div class="absolute -top-1 -right-1 w-6 h-6 bg-background-dark border-2 border-primary/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[14px] font-bold">pin</span>
+</div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-1.5">
+<p class="text-white text-base font-semibold leading-tight line-clamp-1">David Kim</p>
+<span class="material-symbols-outlined text-primary text-[16px] font-fill">lock</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[#9da6b9] text-[14px]">key</span>
+<p class="text-[#9da6b9] text-sm font-normal leading-normal line-clamp-1 text-preview-blur">Meeting at the usual place? No trace left.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2 shrink-0">
+<p class="text-[#9da6b9] text-[12px] font-medium">Tue</p>
+</div>
+</div>
+</div>
+<div class="fixed bottom-24 right-6 z-40">
+<button class="bg-primary hover:bg-blue-600 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-all active:scale-95">
+<span class="material-symbols-outlined text-3xl">add_comment</span>
+</button>
+</div>
+<div class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 ios-blur border-t border-white/10 px-6 pt-3 pb-8 flex justify-between items-center z-50">
+<div class="flex flex-col items-center gap-1 cursor-pointer">
+<span class="material-symbols-outlined text-primary text-[28px] font-variation-fill">chat_bubble</span>
+<span class="text-[10px] text-primary font-bold">Chats</span>
+</div>
+<div class="flex flex-col items-center gap-1 cursor-pointer opacity-50">
+<span class="material-symbols-outlined text-white text-[28px]">contacts</span>
+<span class="text-[10px] text-white">Contacts</span>
+</div>
+<div class="flex flex-col items-center gap-1 cursor-pointer opacity-50">
+<span class="material-symbols-outlined text-white text-[28px]">lock</span>
+<span class="text-[10px] text-white">Vault</span>
+</div>
+<div class="flex flex-col items-center gap-1 cursor-pointer opacity-50">
+<span class="material-symbols-outlined text-white text-[28px]">key</span>
+<span class="text-[10px] text-white">Keys</span>
+</div>
+</div>
+<div class="fixed bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-white/20 rounded-full z-50"></div>
+</div>
+
+</body></html>
